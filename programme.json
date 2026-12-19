@@ -9,11 +9,13 @@
       "description": "Des récits vécus dans des lieux dits « hantés », racontés par Marie-Reine Baccam, autrice d'un livre autobiographique consacré à ses expériences paranormales. Chaque histoire ouvre la discussion sur les différentes façons de communiquer avec l'invisible, et chacun peut partager son propre vécu. Installation à l'ombre, sur coussins et tapis. Public adulte.",
       "intervenant": "Entre Trois Mondes",
       "exposantId": "recquHUTG9p4234Zf",
+      "lieu": "Le Cercle des Lumières",
+      "lieuOfficiel": "Spiritualité & Sagesse",
       "duree": "45 min",
       "capacite": "20 personnes",
       "prix": "Gratuit",
-      "jour": "",
-      "heure": ""
+      "jour": "Samedi 5 juin",
+      "heure": "15h00"
     },
     {
       "id": "reclnFMJ1X9YzyLmt",
@@ -23,11 +25,13 @@
       "description": "Animé par Alexandra, sophrologue certifiée, cet atelier commence par une courte présentation de la sophrologie. Viennent ensuite des exercices simples de relaxation dynamique et de visualisation, pour reprendre contact avec son corps et repartir avec quelques gestes de détente à refaire chez soi. Accessible à tous : des chaises sont prévues pour ceux qui ne peuvent pas s'asseoir au sol.",
       "intervenant": "Cabinet de Sophrologie Résilience",
       "exposantId": "reccZJ7pycM7XZJbz",
+      "lieu": "Le Jardin du Corps",
+      "lieuOfficiel": "Bien-être & Pratiques Naturelles",
       "duree": "45 min",
       "capacite": "8 personnes",
       "prix": "Gratuit",
-      "jour": "",
-      "heure": ""
+      "jour": "Dimanche 6 juin",
+      "heure": "11h30"
     }
   ]
 }
