@@ -1,0 +1,95 @@
+{
+  "edition": 2027,
+  "exposants": [
+    {
+      "id": "recZ9bOVUTYwV1xoB",
+      "nom": "Ayaé",
+      "quartier": "atelier-des-mains",
+      "univers": "L'Atelier des Mains",
+      "quartierOfficiel": "Artisans du Vivant",
+      "activite": "",
+      "lien": "https://en préparation",
+      "photo": "img/attwViocLUkvQAVUb.png"
+    },
+    {
+      "id": "reccZJ7pycM7XZJbz",
+      "nom": "Cabinet de Sophrologie Résilience",
+      "quartier": "jardin-du-corps",
+      "univers": "Le Jardin du Corps",
+      "quartierOfficiel": "Bien-être & Pratiques Naturelles",
+      "activite": "",
+      "lien": "https://www.sophrologie-resilience-vias.fr/",
+      "photo": ""
+    },
+    {
+      "id": "recquHUTG9p4234Zf",
+      "nom": "Entre Trois Mondes",
+      "quartier": "cercle-des-lumieres",
+      "univers": "Le Cercle des Lumières",
+      "quartierOfficiel": "Spiritualité & Sagesse",
+      "activite": "Ce stand propose des outils de rééquilibrage énergétique : pendules en pierres, dessins actifs et kits d’apprentissage de la radiesthésie, ainsi que des bijoux et coffrets inspirés de la nature. Des mini-tirages de tarot, runes ou oracles permettent d’explorer l’intuition et la guidance personnelle. Des créations uniques en pierres, bois ou galets, ainsi que des talismans énergétiques, y sont également exposés. Un livre autobiographique, mêlant récits et expériences paranormales, est disponible à la vente.",
+      "lien": "https://entre-trois-mondes.com/",
+      "photo": "img/atthrqVJAuDmHGEyC.jpg"
+    },
+    {
+      "id": "rec5ClCmhEg5Xd3KG",
+      "nom": "Ily's",
+      "quartier": "tablee-des-peupliers",
+      "univers": "La Tablée des Peupliers",
+      "quartierOfficiel": "Saveurs du Vivant",
+      "activite": "Des poke bowls et wraps gourmands, savoureux et personnalisables, s’adaptent à tous les goûts, aux végétariens comme aux régimes spécifiques. Des bols de fruits frais et des boissons rafraîchissantes complètent l’offre pour une pause gourmande et équilibrée. Une cuisine végétale, généreuse et colorée, à déguster sur place ou à emporter.",
+      "lien": "",
+      "photo": "img/attd4b6V8WHgaFp7R.jpg"
+    },
+    {
+      "id": "recVKA7hBZd6nYO85",
+      "nom": "La belle crêpe",
+      "quartier": "tablee-des-peupliers",
+      "univers": "La Tablée des Peupliers",
+      "quartierOfficiel": "Saveurs du Vivant",
+      "activite": "Ce stand régalera les visiteurs avec des crêpes, galettes, gaufres, croque-monsieur et boissons, le tout préparé artisanalement sur place. Les recettes traditionnelles et les ingrédients soigneusement sélectionnés promettent des saveurs authentiques et gourmandes. Une pause gourmande et conviviale pour se ressourcer en plein cœur du festival.",
+      "lien": "",
+      "photo": "img/attHP6mGBf0kJQIgq.jpg"
+    },
+    {
+      "id": "reccBsbcEYNG6wbus",
+      "nom": "La Fée Sandra Bijoux",
+      "quartier": "atelier-des-mains",
+      "univers": "L'Atelier des Mains",
+      "quartierOfficiel": "Artisans du Vivant",
+      "activite": "Découvrez un univers de bijoux artisanaux, imaginés et assemblés à la main autour de la beauté des pierres naturelles. Bracelets, colliers, boucles d’oreilles et pendentifs se déclinent en créations délicates, inspirées par l’harmonie, la protection, l’énergie et les chemins de vie. Sandra propose également des bijoux personnalisés, permettant à chacun de choisir ses pierres, ses couleurs et ses associations pour composer un bijou qui lui ressemble. À retrouver dans le quartier 🎨 Artisans du Vivant du Village des Possibles.",
+      "lien": "https://Lafeesandra.fr",
+      "photo": "img/attvAXueC4RtkSi6A.png"
+    },
+    {
+      "id": "rec5XOmUvnHYIVhsF",
+      "nom": "La Fibre Nomade",
+      "quartier": "atelier-des-mains",
+      "univers": "L'Atelier des Mains",
+      "quartierOfficiel": "Artisans du Vivant",
+      "activite": "Ce stand propose des bijoux entièrement fabriqués à la main, inspirés par la nature, le nomadisme et les univers tribaux. Les créations allient macramé, travail du laiton, pierres et plumes naturelles, pour des pièces uniques et originales. L’espace, conçu comme une petite forêt enchantée en bois, offre une présentation immersive et soignée. Une expérience artisanale où chaque détail raconte une histoire.",
+      "lien": "https://https//lafibrenomade.fr/",
+      "photo": "img/attu1IgcK29WGjEIr.jpg"
+    },
+    {
+      "id": "recG6SKDMbH1z1Z3v",
+      "nom": "La Forêt des Rêves",
+      "quartier": "atelier-des-mains",
+      "univers": "L'Atelier des Mains",
+      "quartierOfficiel": "Artisans du Vivant",
+      "activite": "Ce stand invite à une escapade onirique au cœur de la Forêt des Rêves. On y découvre des peintures intuitives, mêlant acrylique, aquarelle et encre, déclinées en cartes postales, affiches ou livres de coloriage, ainsi qu'une Encyclopédie féerique auto-éditée. Les bijoux en perles de verre, tissés à la main perle par perle, célèbrent la nature et les symboles ancestraux à travers des motifs géométriques et des vibrations intimes. Une invitation à ralentir, à contempler et à se reconnecter à la poésie du vivant.",
+      "lien": "",
+      "photo": "img/att9Pm9vpqLFu3aI1.jpg"
+    },
+    {
+      "id": "recrq7RKNz6N771QM",
+      "nom": "Morgane Godéas - Voyage au cœur de l'Être",
+      "quartier": "cercle-des-lumieres",
+      "univers": "Le Cercle des Lumières",
+      "quartierOfficiel": "Spiritualité & Sagesse",
+      "activite": "Voyage au cœur de l'Être propose un accompagnement holistique qui mêle tarologie, lecture énergétique et écoute consciente. Formée à la tarologie humaniste, à la PNL, au coaching de l'être, à la communication non violente et au reiki, la praticienne aide chacun à mettre en lumière ce qui reste inconscient pour y voir plus clair.\n\nAu Village des Possibles : lectures des énergies de naissance et tirages individuels de 30 minutes (20 €). Pratique réservée à un public majeur.",
+      "lien": "",
+      "photo": "img/att0Snu3HH9KjEFJ3.jpg"
+    }
+  ]
+}
