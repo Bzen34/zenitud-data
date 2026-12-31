@@ -2,6 +2,16 @@
   "edition": 2027,
   "exposants": [
     {
+      "id": "reclpDjwYqr7mgpyy",
+      "nom": "Anita Faucher - Chi Nei Tsang, Massages & Rituels Corporels",
+      "quartier": "jardin-du-corps",
+      "univers": "Le Jardin du Corps",
+      "quartierOfficiel": "Bien-être & Pratiques Naturelles",
+      "activite": "",
+      "lien": "https://anitafaucher.com",
+      "photo": "img/att6G1HUbBxcYqsI4.jpg"
+    },
+    {
       "id": "recZ9bOVUTYwV1xoB",
       "nom": "Ayaé",
       "quartier": "atelier-des-mains",
@@ -20,6 +30,16 @@
       "activite": "Le Cabinet de Sophrologie Résilience propose un accompagnement qui associe sophrologie, psychoéducation et régulation du système nerveux. Sophrologue certifiée RNCP, la praticienne accompagne enfants, adolescents, adultes et seniors, avec une attention particulière aux personnes hypersensibles et neuro-atypiques (HPI, TDAH, TSA, Dys…). Une approche douce et concrète pour mieux comprendre son fonctionnement, apprivoiser ses émotions et transformer ses particularités en forces.",
       "lien": "https://www.sophrologie-resilience-vias.fr/",
       "photo": "img/attInKlXlcrKRKjtH.jpg"
+    },
+    {
+      "id": "recncSsCTu0prDtqL",
+      "nom": "ElisArt - Photographie & Accompagnement",
+      "quartier": "jardin-du-corps",
+      "univers": "Le Jardin du Corps",
+      "quartierOfficiel": "Bien-être & Pratiques Naturelles",
+      "activite": "",
+      "lien": "https://www.jingoo.com/elisart-photo/",
+      "photo": "img/attHlvJZ4ufPyBwoN.jpg"
     },
     {
       "id": "recquHUTG9p4234Zf",
@@ -90,6 +110,16 @@
       "activite": "Voyage au cœur de l'Être propose un accompagnement holistique qui mêle tarologie, lecture énergétique et écoute consciente. Formée à la tarologie humaniste, à la PNL, au coaching de l'être, à la communication non violente et au reiki, la praticienne aide chacun à mettre en lumière ce qui reste inconscient pour y voir plus clair.\n\nAu Village des Possibles : lectures des énergies de naissance et tirages individuels de 30 minutes (20 €). Pratique réservée à un public majeur.",
       "lien": "",
       "photo": "img/att0Snu3HH9KjEFJ3.jpg"
+    },
+    {
+      "id": "rec9D9Pr9ZD5F2tQX",
+      "nom": "TERRE DE LUMIERE",
+      "quartier": "cercle-des-lumieres",
+      "univers": "Le Cercle des Lumières",
+      "quartierOfficiel": "Spiritualité & Sagesse",
+      "activite": "",
+      "lien": "https://editions-terre-de-lumiere.com/",
+      "photo": ""
     }
   ]
 }
